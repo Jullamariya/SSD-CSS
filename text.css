@@ -104,10 +104,27 @@ text-align:left;}
 .description{color:black;
 width:230px;
 margin-bottom:15px;}
-.button{
+/* .button{
   background-color: rgb(56, 226, 56);
   color:white;
   border:none;
   padding:6px 10px;
   border-radius: 2px;
+} */
+
+
+/* 
+.name{
+  font-size:18px;
+  padding:10px;
+}
+.email{
+  margin-top:10px;
+  display:block;
+  padding:10px 20px;
+} */
+
+
+.division{
+  display:inline-block;
 }

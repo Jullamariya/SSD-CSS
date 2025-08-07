@@ -1,0 +1,41 @@
+div{
+  display:grid;
+  grid-template-columns:100px 100px 200px;
+}
+.firstdiv{
+  margin-bottom: 10px;
+}
+.divone{
+ background-color: lightblue;
+}
+.divtwo{
+ background-color: pink;
+}
+.divthree{
+background-color: yellow;
+}
+.divfour{
+  background-color: darksalmon;
+}
+.three{
+  margin-top:30px;
+  display: grid;
+  grid-template-columns: 100px 1fr;
+}
+.divfive{
+  background-color: aqua;
+}
+.divsix{
+  background-color: rgb(240, 218, 131);
+}
+
+.fourdiv{
+  margin-top:10px;
+  grid-template-columns: 100px 1fr 2fr;
+}
+.fivediv{
+   height:200px;
+   grid-template-columns: 1fr 1fr 1fr;
+   column-gap:20px;
+   row-gap:40px;
+}

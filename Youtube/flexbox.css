@@ -1,0 +1,75 @@
+.style{
+  display:flex;
+  flex-direction: row;
+  margin-top:30px;
+}
+
+.flexone{
+  background-color: lightblue;
+}
+.flextwo{
+  background-color: yellow;
+}.flexthree{
+  background-color:chartreuse;
+  width:100px;
+}
+.flexfour{
+  background-color: aquamarine;
+  flex:1;
+}
+.flexfive{
+  width:100px;
+background-color: coral;
+}
+.flexsix{
+  flex:1;
+background-color: rgb(136, 116, 35);
+}
+.flexseven{
+  flex:2;
+  background-color: cornflowerblue;}
+
+.sheet{
+  display:flex;
+  flex-direction: row;
+  margin-top:30px;
+  border-width:1px;
+  border-style:solid;
+  border-color: gray;
+  height:70px;
+  justify-content: center;
+}
+.sheets{
+  display:flex;
+  flex-direction: row;
+  margin-top:30px;
+  border-width:1px;
+  border-style:solid;
+  border-color: gray;
+  height:70px;
+  justify-content: space-between;
+}
+.styles{
+  display:flex;
+  flex-direction: row;
+  margin-top:30px;
+  border-width:1px;
+  border-style:solid;
+  border-color: gray;
+  height:70px;
+  justify-content: space-between;
+  align-items:start;
+}
+
+.flexeight{
+  background-color:rgb(115, 115, 211);
+  width:100px;
+}
+.flexnine{
+  background-color:palevioletred;
+  width:100px;
+}
+.flexten{
+  background-color: rgb(194, 197, 28);
+  width:100px;
+}
